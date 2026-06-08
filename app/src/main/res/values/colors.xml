@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+
+    <!-- Primary pink used for ActionBar, buttons, and highlights -->
+    <color name="pink_primary">#F48FB1</color>
+
+    <!-- Darker pink used for button pressed states, accents, borders -->
+    <color name="pink_dark">#C2185B</color>
+
+    <!-- Medium pink used for secondary buttons / dividers -->
+    <color name="pink_medium">#F06292</color>
+
+    <!-- Very light pink used for screen backgrounds -->
+    <color name="pink_background">#FCE4EC</color>
+
+    <!-- Card/surface background: slightly off-white with a pinkish tint -->
+    <color name="pink_surface">#FFF0F5</color>
+
+    <!-- Light pink used for list item row backgrounds -->
+    <color name="pink_light">#F8BBD0</color>
+
+    <!-- Accent color for "Save" button (a warm rose) -->
+    <color name="pink_accent">#E91E63</color>
+
+    <!-- Text colors -->
+    <color name="text_primary">#4A1A2C</color>     <!-- Deep plum for main text -->
+    <color name="text_secondary">#880E4F</color>    <!-- Dark rose for labels -->
+    <color name="text_on_pink">#FFFFFF</color>      <!-- White text on pink backgrounds -->
+    <color name="text_hint">#F48FB1</color>         <!-- Hint text in EditTexts -->
+
+    <!-- Result card highlight color -->
+    <color name="result_card_bg">#FFEBF0</color>
+
+    <!-- Delete button color (still on-brand: deep rose) -->
+    <color name="color_delete">#D81B60</color>
+
+    <!-- Update / Save button color -->
+    <color name="color_update">#F06292</color>
+
+    <!-- Status bar color (darker than primary) -->
+    <color name="status_bar_color">#AD1457</color>
+
+</resources>

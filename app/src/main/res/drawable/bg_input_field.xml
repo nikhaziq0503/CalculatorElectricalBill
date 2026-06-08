@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    bg_input_field.xml  –  Custom background drawable for EditText & Spinner
+    Applied as android:background="@drawable/bg_input_field"
+    Gives a rounded rectangle with a soft pink border matching our theme.
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Fill colour: near-white with a pink tint -->
+    <solid android:color="@color/pink_surface" />
+
+    <!-- Rounded corners so the fields look modern -->
+    <corners android:radius="10dp" />
+
+    <!-- Subtle border using the light pink accent -->
+    <stroke
+        android:width="1.5dp"
+        android:color="@color/pink_light" />
+
+</shape>

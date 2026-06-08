@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ============================================================ -->
+    <!-- strings.xml                                                   -->
+    <!-- All user-facing strings are centralised here for easy        -->
+    <!-- localisation and to avoid hard-coded text in layouts.        -->
+    <!-- ============================================================ -->
+
+    <!-- App name displayed on title bar and launcher -->
+    <string name="app_name">Calculator Electrical Bill</string>
+
+    <!-- ── MainActivity strings ── -->
+    <string name="label_month">Select Month</string>
+    <string name="label_units">Units Used (kWh)</string>
+    <string name="hint_units">Enter units (1 – 1000)</string>
+    <string name="label_rebate">Rebate (%)</string>
+    <string name="btn_calculate">Calculate</string>
+    <string name="btn_save">Save to Database</string>
+    <string name="label_total_charges">Total Charges</string>
+    <string name="label_final_cost">Final Cost (after rebate)</string>
+    <string name="result_placeholder">RM 0.00</string>
+    <string name="nav_history">History</string>
+    <string name="nav_about">About</string>
+
+    <!-- Validation messages -->
+    <string name="error_units_empty">Please enter the number of units.</string>
+    <string name="error_units_range">Units must be between 1 and 1000.</string>
+    <string name="error_calculate_first">Please calculate the bill first.</string>
+    <string name="msg_saved_ok">Record saved successfully!</string>
+    <string name="msg_save_failed">Failed to save record.</string>
+
+    <!-- ── HistoryActivity strings ── -->
+    <string name="title_history">Bill History</string>
+    <string name="history_empty">No records found. Calculate and save a bill first.</string>
+
+    <!-- ── DetailsActivity strings ── -->
+    <string name="title_details">Bill Details</string>
+    <string name="label_detail_month">Month</string>
+    <string name="label_detail_units">Units Used (kWh)</string>
+    <string name="label_detail_rebate">Rebate Applied</string>
+    <string name="label_detail_total">Total Charges (RM)</string>
+    <string name="label_detail_final">Final Cost (RM)</string>
+    <string name="btn_update">Update Record</string>
+    <string name="btn_delete">Delete Record</string>
+    <string name="msg_update_ok">Record updated successfully!</string>
+    <string name="msg_update_failed">Failed to update record.</string>
+    <string name="msg_delete_ok">Record deleted.</string>
+    <string name="msg_delete_failed">Failed to delete record.</string>
+    <string name="dialog_delete_title">Confirm Delete</string>
+    <string name="dialog_delete_msg">Are you sure you want to delete this record? This action cannot be undone.</string>
+    <string name="dialog_yes">Yes, Delete</string>
+    <string name="dialog_no">Cancel</string>
+
+    <!-- ── AboutActivity strings ── -->
+    <string name="title_about">About</string>
+    <string name="about_name">Nik Mohamad Haziq Haikal Bin Mazlan</string>
+    <string name="about_student_id">2025128381</string>
+    <string name="about_course">CDCS251 – Bachelor of Computer Science (Hons.) in Netcentric Computing</string>
+    <string name="about_copyright">© 2026 Nik Haziq. All rights reserved.</string>
+    <string name="about_github">https://github.com/nikhaziq0503</string>
+    <string name="about_instructions_title">How to Use This App</string>
+    <string name="about_instructions"><![CDATA[
+        1. On the Calculator screen, select the billing month from the dropdown.<br/><br/>
+        2. Enter the total number of units (kWh) consumed for that month. The value must be between 1 and 1000.<br/><br/>
+        3. Use the Rebate slider to apply a government rebate between 0% and 5%.<br/><br/>
+        4. Tap <b>Calculate</b> to see your estimated Total Charges and Final Cost after rebate.<br/><br/>
+        5. Tap <b>Save to Database</b> to store the result in the local history.<br/><br/>
+        6. Open the <b>History</b> screen from the menu to see all saved records.<br/><br/>
+        7. Tap any record in History to view its full details, edit the values, or delete it.<br/><br/>
+        <b>Tariff Tiers (TNB Domestic Rate):</b><br/>
+        • First 200 kWh — 21.8 sen/kWh<br/>
+        • Next 100 kWh — 33.4 sen/kWh<br/>
+        • Next 300 kWh — 51.6 sen/kWh<br/>
+        • Above 600 kWh — 54.6 sen/kWh
+    ]]></string>
+
+    <!-- Month array used by the Spinner -->
+    <string-array name="months_array">
+        <item>January</item>
+        <item>February</item>
+        <item>March</item>
+        <item>April</item>
+        <item>May</item>
+        <item>June</item>
+        <item>July</item>
+        <item>August</item>
+        <item>September</item>
+        <item>October</item>
+        <item>November</item>
+        <item>December</item>
+    </string-array>
+
+    <!-- Rebate options for RadioGroup -->
+    <string name="rebate_0">0%</string>
+    <string name="rebate_1">1%</string>
+    <string name="rebate_2">2%</string>
+    <string name="rebate_3">3%</string>
+    <string name="rebate_4">4%</string>
+    <string name="rebate_5">5%</string>
+
+</resources>

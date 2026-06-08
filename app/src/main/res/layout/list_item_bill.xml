@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    list_item_bill.xml  –  Layout for a single row in the History ListView
+    =====================================================================
+    Each row shows:
+      Left  : Month name  (large text)
+      Right : Final Cost  (RM x.xx)
+    The entire row is clickable (handled in HistoryActivity).
+    =====================================================================
+-->
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="6dp"
+    app:cardBackgroundColor="@color/pink_surface"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="2dp">
+
+    <!-- Ripple effect on tap (android:foreground for API 23+) -->
+    <LinearLayout
+        android:fitsSystemWindows="true"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="16dp"
+        android:gravity="center_vertical"
+        android:foreground="?android:attr/selectableItemBackground">
+
+        <!-- ── Left: Month name ────────────────────────────────── -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvItemMonth"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="January"
+                android:textColor="@color/text_primary"
+                android:textSize="17sp"
+                android:fontFamily="sans-serif-medium"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Tap to view details"
+                android:textColor="@color/text_hint"
+                android:textSize="12sp"
+                android:layout_marginTop="2dp"/>
+
+        </LinearLayout>
+
+        <!-- ── Right: Final Cost ───────────────────────────────── -->
+        <TextView
+            android:id="@+id/tvItemFinalCost"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="RM 0.00"
+            android:textColor="@color/pink_dark"
+            android:textSize="18sp"
+            android:fontFamily="sans-serif-medium"/>
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

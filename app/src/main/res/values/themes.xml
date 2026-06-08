@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="AppTheme" parent="Theme.MaterialComponents.Light.DarkActionBar">
+        <!-- Primary brand colour (ActionBar, buttons) -->
+        <item name="colorPrimary">@color/pink_primary</item>
+        <!-- Darker variant (status bar) -->
+        <item name="colorPrimaryDark">@color/status_bar_color</item>
+        <!-- Accent / FAB colour -->
+        <item name="colorAccent">@color/pink_accent</item>
+        <!-- App-wide background -->
+        <item name="android:windowBackground">@color/pink_background</item>
+        <!-- EditText cursor & underline colour -->
+        <item name="colorControlActivated">@color/pink_dark</item>
+        <item name="colorControlNormal">@color/pink_medium</item>
+        <!-- Text colour for the ActionBar title -->
+        <item name="actionBarStyle">@style/PinkActionBar</item>
+    </style>
+
+    <!-- Custom ActionBar style so the title text is white on pink -->
+    <style name="PinkActionBar" parent="Widget.AppCompat.ActionBar">
+        <item name="background">@color/pink_primary</item>
+        <item name="titleTextStyle">@style/PinkActionBarTitle</item>
+    </style>
+
+    <style name="PinkActionBarTitle" parent="TextAppearance.AppCompat.Widget.ActionBar.Title">
+        <item name="android:textColor">@color/text_on_pink</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <!-- ── Button styles ── -->
+
+    <!-- Primary "Calculate" button -->
+    <style name="PinkButton" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/pink_primary</item>
+        <item name="android:textColor">@color/text_on_pink</item>
+        <item name="android:textSize">15sp</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="rippleColor">@color/pink_dark</item>
+    </style>
+
+    <!-- Secondary "Save" button -->
+    <style name="PinkButtonAccent" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/pink_accent</item>
+        <item name="android:textColor">@color/text_on_pink</item>
+        <item name="android:textSize">15sp</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="rippleColor">@color/pink_dark</item>
+    </style>
+
+    <!-- Delete button (deep rose) -->
+    <style name="DeleteButton" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/color_delete</item>
+        <item name="android:textColor">@color/text_on_pink</item>
+        <item name="android:textSize">15sp</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+    </style>
+
+    <!-- Update button (medium pink) -->
+    <style name="UpdateButton" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/color_update</item>
+        <item name="android:textColor">@color/text_on_pink</item>
+        <item name="android:textSize">15sp</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+    </style>
+
+    <!-- ── Card / Section label style ── -->
+    <style name="SectionLabel">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:letterSpacing">0.05</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <!-- ── Result value text ── -->
+    <style name="ResultValue">
+        <item name="android:textSize">22sp</item>
+        <item name="android:textColor">@color/pink_dark</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+</resources>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    activity_history.xml  –  History Screen
+    =====================================================================
+    Shows a ListView of all saved bill records.
+    Each row displays Month and Final Cost only (full details on click).
+    An empty-state TextView is shown when no records exist.
+    =====================================================================
+-->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:fitsSystemWindows="true"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/pink_background">
+
+    <!-- Empty state message – visible only when ListView has no items -->
+    <TextView
+        android:id="@+id/tvHistoryEmpty"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:text="@string/history_empty"
+        android:textColor="@color/text_secondary"
+        android:textSize="16sp"
+        android:padding="32dp"
+        android:visibility="gone"/>
+
+    <!--
+        ListView that will be populated from the SQLite database.
+        The list items are defined in list_item_bill.xml.
+    -->
+    <ListView
+        android:id="@+id/listViewHistory"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:divider="@color/pink_light"
+        android:dividerHeight="1dp"
+        android:padding="8dp"
+        android:clipToPadding="false"/>
+
+</LinearLayout>
